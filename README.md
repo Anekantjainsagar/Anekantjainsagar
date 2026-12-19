@@ -23,7 +23,12 @@ A fully local document Q&A system. It chunks documents with a sliding window, em
 
 ## Tech stack
 
-Python, FastAPI, LangChain, LangGraph, React, Next.js, Node.js, MongoDB, AWS, Docker, Ollama, ChromaDB
+- **AI and agents:** LangGraph, CrewAI, LangChain, MCP, RAGAS, LangSmith, Ollama, ChromaDB, LoRA
+- **Languages:** Python, TypeScript, JavaScript
+- **Backend:** FastAPI, Flask, Node.js, Express
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Data:** MongoDB, MySQL, Pandas, scikit-learn, Seaborn
+- **Cloud and tools:** AWS, Firebase, Docker, Git
 
 ## Recognition
 
