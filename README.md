@@ -1,8 +1,8 @@
 # Anekant Jain
 
-**Forward-Deployed Full-Stack AI Engineer** | Indore, India | Open to roles in India or remote
+**Forward-Deployed Full-Stack AI Engineer** | Indore, India
 
-I embed with teams, learn how their work actually happens, and ship AI agents that replace the manual parts. I have 4.5+ years of full-stack experience, including MVPs for 15+ startups. Today I build agentic AI for enterprise cybersecurity at YASH Technologies, where I lead a team of 2-4 engineers.
+I embed with teams, learn how their work actually happens, and ship AI agents that replace the manual parts. I have 2 years of full-time experience, plus freelance full-stack work for 15+ startups. Today I build agentic AI for enterprise cybersecurity at YASH Technologies.
 
 ## What I work on
 
@@ -15,7 +15,6 @@ I embed with teams, learn how their work actually happens, and ship AI agents th
 
 - 12+ LangGraph agents that triage security events for analysts
 - A risk-assessment agent that cut 2-3 weeks of effort to 20-30 minutes
-- A move to self-hosted Llama 3.1 70B that cut inference cost by 35%
 
 ## Recent project: self-improving local RAG
 
